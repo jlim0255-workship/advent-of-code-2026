@@ -91,5 +91,5 @@ def solve_part_2(file_name):
 
 
 if __name__ == "__main__":
-    # print(solve_part_1("puzzle1-input.txt"))
-    print(solve_part_2("puzzle1-input.txt"))
+    # print(solve_part_1("day1-input.txt"))
+    print(solve_part_2("day1-input.txt"))
