@@ -57,7 +57,7 @@ int part1(const vector<string>& lines) {
   return result;
 }
 
-int part2([[maybe_unused]] const vector<string>& lines) {
+int part2(const vector<string>& lines) {
   unordered_map<string, int> counts{};
   for (const string& id : lines) {
     ++counts[id];
